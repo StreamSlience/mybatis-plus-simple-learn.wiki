@@ -1,7 +1,3 @@
-# Mybaits-Plus 逻辑删除
-
-[**mpsl-logicaldeleted**](https://gitee.com/StreamSlience/mybatis-plus-simple-learn/tree/feature-1.0.0%2FStreamSlience/mpsl-logicaldeleted)
-
 SpringBoot配置方式：
 
 - application.yml 或 application.properties加入**全局**配置(如果你的默认值和mp默认的一样,该配置可无): 
